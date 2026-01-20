@@ -6,7 +6,7 @@ export default defineConfig({
   description: "次世代ポータル画面機能ヘルプ",
 
   // GitHub Pages デプロイ設定
-  base: '/help/',
+  base: '/Next-Gen-Portal-Help/',
 
   // 多言語設定
   locales: {
