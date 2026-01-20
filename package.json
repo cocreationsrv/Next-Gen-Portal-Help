@@ -1,0 +1,26 @@
+{
+    "name": "help-docs",
+    "version": "1.0.0",
+    "description": "多語言ヘルプドキュメントサイト",
+    "type": "module",
+    "scripts": {
+        "docs:dev": "vitepress dev docs",
+        "docs:build": "vitepress build docs",
+        "docs:preview": "vitepress preview docs",
+        "download": "node scripts/download-from-backlog.js"
+    },
+    "keywords": [
+        "documentation",
+        "vitepress",
+        "multilingual"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "vitepress": "^1.0.0"
+    },
+    "dependencies": {
+        "axios": "^1.6.0",
+        "dotenv": "^16.3.1"
+    }
+}

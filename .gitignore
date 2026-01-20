@@ -1,0 +1,17 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+cache
+.cache
+.temp
+*.local
+.env
+.env.local
+
+# VitePress
+docs/.vitepress/cache
+docs/.vitepress/dist
+
+# 翻訳キャッシュ
+translations/.cache
